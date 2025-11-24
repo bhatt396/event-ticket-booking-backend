@@ -1,5 +1,36 @@
-node_modules
-# Keep environment variables out of version control
-.env
 
-/src/generated/prisma
+# Node dependencies
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables
+# Keep secrets like DATABASE_URL out of version control
+.env
+.env.local
+.env.*.local
+
+# Build output
+dist/
+build/
+
+# Coverage
+coverage/
+
+# Prisma generated client (custom output)
+src/generated/prisma/
+
+# Prisma local engine files
+.prisma/
+
+# IDEs and OS
+.vscode/
+.idea/
+.DS_Store
+
+# Misc
+.cache/
